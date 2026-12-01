@@ -1,11 +1,11 @@
-## Hi, I'm Abdul 👋
+## Hi, I'm Abdul
 
 Backend software engineer based in London. I build APIs, payment integrations and internal tools, with a strong focus on security. I have an MSc in Cyber Security (Distinction) from Northumbria University.
 
-- 💳 Built Node.js backend services for a BNPL credit platform: 70+ merchants, 350+ credit applications a month, 99.8% payment reliability (Flutterwave)
-- ⚖️ Built Django REST APIs and MongoDB aggregation pipelines for a criminal justice analytics dashboard covering 12,000+ cases
-- 🤖 Build with AI every day using Claude Code and Claude Design. Recently shipped **Tagly**, an internal lost property tool used by 8 staff at House of KOKO
-- 🔐 CompTIA Security+ certified, currently studying for ISC2 CCSP
+- Built Node.js backend services for a BNPL credit platform: 70+ merchants, 350+ credit applications a month, 99.8% payment reliability (Flutterwave)
+- Built Django REST APIs and MongoDB aggregation pipelines for a criminal justice analytics dashboard covering 12,000+ cases
+- Build with AI every day using Claude Code and Claude Design. Recently shipped **Tagly**, an internal lost property tool used by 8 staff at House of KOKO
+- CompTIA Security+ certified, currently studying for ISC2 CCSP
 
 ### Tech stack
 
